@@ -1,0 +1,77 @@
+/* Text Presets */
+.text-preset-1 {
+	font-family: 'Work Sans', sans-serif;
+	font-weight: 700;
+	font-size: 56px;
+	line-height: 66px;
+	letter-spacing: 0;
+}
+.text-preset-1-bold {
+	font-family: 'Work Sans', sans-serif;
+	font-weight: bold;
+	font-size: 32px;
+	
+	letter-spacing: 0;
+}
+.text-preset-2 {
+	font-family: 'Work Sans', sans-serif;
+	font-weight: 600;
+	font-size: 18px;
+	line-height: 21px;
+	letter-spacing: 0;
+}
+
+.text-preset-3 {
+	font-family: 'Work Sans', sans-serif;
+	font-size: 16px;
+	line-height: 24px;
+	letter-spacing: 0;
+}
+.text-preset-4 {
+	font-family: 'Work Sans', sans-serif;
+	font-size: 14px;
+	line-height: 150%;
+	letter-spacing: 0;
+}
+@import "tailwindcss";
+/* Work Sans Variable Fonts */
+@font-face {
+	font-family: 'Work Sans';
+	src: url('./assets/fonts/WorkSans-VariableFont_wght.ttf') format('truetype');
+	font-weight: 100 900;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Work Sans';
+	src: url('./assets/fonts/WorkSans-Italic-VariableFont_wght.ttf') format('truetype');
+	font-weight: 100 900;
+	font-style: italic;
+	font-display: swap;
+}
+
+/* Work Sans Static Fonts */
+@font-face {
+	font-family: 'Work Sans';
+	src: url('./assets/fonts/static/WorkSans-Regular.ttf') format('truetype');
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Work Sans';
+	src: url('./assets/fonts/static/WorkSans-Bold.ttf') format('truetype');
+	font-weight: 700;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Work Sans';
+	src: url('./assets/fonts/static/WorkSans-SemiBold.ttf') format('truetype');
+	font-weight: 600;
+	font-style: normal;
+	font-display: swap;
+}
